@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T04:54:37.317Z",
+ "generatedAt": "2026-12-01T12:05:26.656Z",
  "sources": {
   "alphaVantage": {
    "name": "Alpha Vantage",
@@ -11,8 +11,8 @@
   }
  },
  "fx": {
-  "usdczk": 22.312,
-  "date": "2026-11-27",
+  "usdczk": 22.404,
+  "date": "2026-11-30",
   "monthly": {
    "2005-01": 23.118,
    "2005-02": 22.449,
@@ -276,22 +276,22 @@
    "2026-08": 20.8,
    "2026-09": 21.522,
    "2026-10": 21.814,
-   "2026-11": 22.312
+   "2026-11": 22.404
   },
   "source": "ČNB – kurzy devizového trhu",
   "sourceUrl": "https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt"
  },
  "listing": {
   "counts": {
-   "NYSE": 2703,
+   "NYSE": 2702,
    "BATS": 1521,
-   "NASDAQ": 1356,
-   "NYSE ARCA": 334,
+   "NASDAQ": 1355,
+   "NYSE ARCA": 337,
    "AMEX": 34,
    "NYSE MKT": 7
   },
-  "nyseEtfCount": 3044,
-  "asOf": "2026-11-24",
+  "nyseEtfCount": 3046,
+  "asOf": "2026-12-01",
   "exchanges": {
    "VOO": "NYSE",
    "SPY": "NYSE",
@@ -310,18 +310,18 @@
  "etfs": {
   "VOO": {
    "returns": {
-    "y1": 0.12092416511872295,
-    "y5": 0.1203597961441194,
-    "y10": 0.15404496786065636,
+    "y1": 0.08311390902480631,
+    "y5": 0.1148253956357157,
+    "y10": 0.14614262380151,
     "y20": null,
-    "asOf": "2026-10-30"
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 4917784659,
+    "avgDailyUsd": 5723773229,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -1099,22 +1099,22 @@
     ],
     [
      "2026-11",
-     669.79
+     672.84
     ]
    ],
    "lastPrice": {
-    "close": 669.79,
-    "date": "2026-11-27"
+    "close": 672.84,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:54:52.957Z",
-    "profile": "2026-11-24T07:06:10.150Z"
+    "prices": "2026-12-01T12:05:55.020Z",
+    "profile": "2026-12-01T12:08:18.071Z"
    },
    "profile": {
     "ter": 0.0003,
     "netAssets": 1700000000000,
-    "dividendYield": 0.01,
+    "dividendYield": 0.0102,
     "inception": "2010-09-07",
     "sectors": [
      {
@@ -1169,24 +1169,24 @@
       "weight": 0.0252
      }
     ],
-    "holdingsCount": 515,
-    "asOf": "2026-11-20"
+    "holdingsCount": 475,
+    "asOf": "2026-11-27"
    }
   },
   "SPY": {
    "returns": {
-    "y1": 0.11993128543132014,
-    "y5": 0.11965999882737566,
-    "y10": 0.15338348346454245,
-    "y20": 0.10894495268918014,
-    "asOf": "2026-10-30"
+    "y1": 0.08402927819730355,
+    "y5": 0.11461789214845797,
+    "y10": 0.1457034051722692,
+    "y20": 0.10615812298091032,
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 31098225376,
+    "avgDailyUsd": 35733569046,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -2240,17 +2240,17 @@
     ],
     [
      "2026-11",
-     728.32
+     732.92
     ]
    ],
    "lastPrice": {
-    "close": 728.32,
-    "date": "2026-11-27"
+    "close": 732.92,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:55:06.041Z",
-    "profile": "2026-11-24T07:06:23.158Z"
+    "prices": "2026-12-01T12:06:08.128Z",
+    "profile": "2026-12-01T12:08:31.146Z"
    },
    "profile": {
     "ter": 0.000945,
@@ -2260,19 +2260,19 @@
     "sectors": [
      {
       "name": "INFORMATION TECHNOLOGY",
-      "weight": 0.351
+      "weight": 0.345
      },
      {
       "name": "FINANCIALS",
-      "weight": 0.11
+      "weight": 0.109
      },
      {
       "name": "HEALTHCARE",
-      "weight": 0.106
+      "weight": 0.107
      },
      {
       "name": "CONSUMER DISCRETIONARY",
-      "weight": 0.096
+      "weight": 0.098
      },
      {
       "name": "COMMUNICATION SERVICES",
@@ -2280,54 +2280,54 @@
      },
      {
       "name": "INDUSTRIALS",
-      "weight": 0.082
+      "weight": 0.083
      }
     ],
     "holdings": [
      {
       "symbol": "AAPL",
       "name": "APPLE INC",
-      "weight": 0.0804
+      "weight": 0.0837
      },
      {
       "symbol": "MSFT",
       "name": "MICROSOFT CORP",
-      "weight": 0.0601
+      "weight": 0.0587
      },
      {
       "symbol": "NVDA",
       "name": "NVIDIA CORP",
-      "weight": 0.059
+      "weight": 0.0583
      },
      {
       "symbol": "AMZN",
       "name": "AMAZON.COM INC",
-      "weight": 0.0395
+      "weight": 0.0387
      },
      {
       "symbol": "GOOGL",
       "name": "ALPHABET INC CLASS A",
-      "weight": 0.026
+      "weight": 0.0259
      }
     ],
-    "holdingsCount": 503,
-    "asOf": "2026-11-20"
+    "holdingsCount": 505,
+    "asOf": "2026-11-27"
    }
   },
   "IVV": {
    "returns": {
-    "y1": 0.1209899227852076,
-    "y5": 0.1204262109411891,
-    "y10": 0.1539479404709223,
-    "y20": 0.10935354799871022,
-    "asOf": "2026-10-30"
+    "y1": 0.08304738083716878,
+    "y5": 0.11490209512320382,
+    "y10": 0.14612081031977664,
+    "y20": 0.10650228762769731,
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 4831362911,
+    "avgDailyUsd": 5139719266,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -3381,17 +3381,17 @@
     ],
     [
      "2026-11",
-     731.9
+     735.25
     ]
    ],
    "lastPrice": {
-    "close": 731.9,
-    "date": "2026-11-27"
+    "close": 735.25,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:55:19.050Z",
-    "profile": "2026-11-24T07:06:36.258Z"
+    "prices": "2026-12-01T12:06:21.092Z",
+    "profile": "2026-12-01T12:08:44.148Z"
    },
    "profile": {
     "ter": 0.0003,
@@ -3401,11 +3401,11 @@
     "sectors": [
      {
       "name": "INFORMATION TECHNOLOGY",
-      "weight": 0.351
+      "weight": 0.347
      },
      {
       "name": "FINANCIALS",
-      "weight": 0.11
+      "weight": 0.109
      },
      {
       "name": "HEALTHCARE",
@@ -3413,7 +3413,7 @@
      },
      {
       "name": "CONSUMER DISCRETIONARY",
-      "weight": 0.096
+      "weight": 0.099
      },
      {
       "name": "COMMUNICATION SERVICES",
@@ -3428,47 +3428,47 @@
      {
       "symbol": "AAPL",
       "name": "APPLE INC",
-      "weight": 0.0805
-     },
-     {
-      "symbol": "MSFT",
-      "name": "MICROSOFT CORP",
-      "weight": 0.0601
+      "weight": 0.0831
      },
      {
       "symbol": "NVDA",
       "name": "NVIDIA CORP",
-      "weight": 0.0591
+      "weight": 0.0605
+     },
+     {
+      "symbol": "MSFT",
+      "name": "MICROSOFT CORP",
+      "weight": 0.0593
      },
      {
       "symbol": "AMZN",
       "name": "AMAZON.COM INC",
-      "weight": 0.0395
+      "weight": 0.0398
      },
      {
       "symbol": "GOOGL",
       "name": "ALPHABET INC CLASS A",
-      "weight": 0.026
+      "weight": 0.0263
      }
     ],
-    "holdingsCount": 467,
-    "asOf": "2026-11-20"
+    "holdingsCount": 508,
+    "asOf": "2026-11-27"
    }
   },
   "VTI": {
    "returns": {
-    "y1": 0.12048948476240451,
-    "y5": 0.10954280041271991,
-    "y10": 0.1487250687340651,
-    "y20": 0.10821450121447684,
-    "asOf": "2026-10-30"
+    "y1": 0.08597481036494203,
+    "y5": 0.10645694478052481,
+    "y10": 0.14041939127632053,
+    "y20": 0.10540808701302451,
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 1109670283,
+    "avgDailyUsd": 1269922308,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -4522,22 +4522,22 @@
     ],
     [
      "2026-11",
-     359.4
+     361.08
     ]
    ],
    "lastPrice": {
-    "close": 359.4,
-    "date": "2026-11-27"
+    "close": 361.08,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:55:31.965Z",
-    "profile": "2026-11-24T07:06:49.325Z"
+    "prices": "2026-12-01T12:06:33.959Z",
+    "profile": "2026-12-01T12:08:57.306Z"
    },
    "profile": {
     "ter": 0.0003,
     "netAssets": 1800000000000,
-    "dividendYield": 0.0103,
+    "dividendYield": 0.0102,
     "inception": "2001-05-24",
     "sectors": [
      {
@@ -4593,23 +4593,23 @@
      }
     ],
     "holdingsCount": 2531,
-    "asOf": "2026-11-20"
+    "asOf": "2026-11-27"
    }
   },
   "VT": {
    "returns": {
-    "y1": 0.12315597211235474,
-    "y5": 0.09883447944097634,
-    "y10": 0.12361166576940175,
+    "y1": 0.0889446717689002,
+    "y5": 0.09832869096075658,
+    "y10": 0.1190552435251937,
     "y20": null,
-    "asOf": "2026-10-30"
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 397277745,
+    "avgDailyUsd": 433423455,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -5495,17 +5495,17 @@
     ],
     [
      "2026-11",
-     150.18
+     150.92
     ]
    ],
    "lastPrice": {
-    "close": 150.18,
-    "date": "2026-11-27"
+    "close": 150.92,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:55:45.015Z",
-    "profile": "2026-11-24T07:07:02.184Z"
+    "prices": "2026-12-01T12:06:47.164Z",
+    "profile": "2026-12-01T12:09:10.103Z"
    },
    "profile": {
     "ter": 0.0006,
@@ -5566,23 +5566,23 @@
      }
     ],
     "holdingsCount": 314,
-    "asOf": "2026-11-20"
+    "asOf": "2026-11-27"
    }
   },
   "VEA": {
    "returns": {
-    "y1": 0.16887008103313028,
-    "y5": 0.09216053653023937,
-    "y10": 0.09822738029049916,
+    "y1": 0.11749073898097118,
+    "y5": 0.09483297132326762,
+    "y10": 0.09601710473073677,
     "y20": null,
-    "asOf": "2026-10-30"
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 659561618,
+    "avgDailyUsd": 739642881,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -6512,17 +6512,17 @@
     ],
     [
      "2026-11",
-     66.86
+     67.03
     ]
    ],
    "lastPrice": {
-    "close": 66.86,
-    "date": "2026-11-27"
+    "close": 67.03,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:55:57.993Z",
-    "profile": "2026-11-24T07:07:15.337Z"
+    "prices": "2026-12-01T12:07:00.101Z",
+    "profile": "2026-12-01T12:09:23.317Z"
    },
    "profile": {
     "ter": 0.0003,
@@ -6579,23 +6579,23 @@
      }
     ],
     "holdingsCount": 2839,
-    "asOf": "2026-11-20"
+    "asOf": "2026-11-27"
    }
   },
   "VWO": {
    "returns": {
-    "y1": 0.0326116275306052,
-    "y5": 0.04910008959769252,
-    "y10": 0.0684112605664502,
-    "y20": 0.05116024848219114,
-    "asOf": "2026-10-30"
+    "y1": 0.03650165625582602,
+    "y5": 0.05350376333350382,
+    "y10": 0.07192936822392482,
+    "y20": 0.047004497518116306,
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 397246761,
+    "avgDailyUsd": 503890575,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -7637,17 +7637,17 @@
     ],
     [
      "2026-11",
-     54.08
+     55.04
     ]
    ],
    "lastPrice": {
-    "close": 54.08,
-    "date": "2026-11-27"
+    "close": 55.04,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:56:10.958Z",
-    "profile": "2026-11-24T07:07:28.075Z"
+    "prices": "2026-12-01T12:07:13.114Z",
+    "profile": "2026-12-01T12:09:36.050Z"
    },
    "profile": {
     "ter": 0.0006,
@@ -7683,23 +7683,23 @@
      }
     ],
     "holdingsCount": 12,
-    "asOf": "2026-11-20"
+    "asOf": "2026-11-27"
    }
   },
   "SCHD": {
    "returns": {
-    "y1": 0.3842731405358353,
-    "y5": 0.1061724598829632,
-    "y10": 0.13698776601672424,
+    "y1": 0.32937721078355975,
+    "y5": 0.1086487407404857,
+    "y10": 0.13225873236504548,
     "y20": null,
-    "asOf": "2026-10-30"
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 777803947,
+    "avgDailyUsd": 815731242,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -8425,17 +8425,17 @@
     ],
     [
      "2026-11",
-     35.67
+     35.44
     ]
    ],
    "lastPrice": {
-    "close": 35.67,
-    "date": "2026-11-27"
+    "close": 35.44,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:56:23.994Z",
-    "profile": "2026-11-24T07:07:41.093Z"
+    "prices": "2026-12-01T12:07:26.114Z",
+    "profile": "2026-12-01T12:09:49.077Z"
    },
    "profile": {
     "ter": 0.0006,
@@ -8445,15 +8445,15 @@
     "sectors": [
      {
       "name": "CONSUMER STAPLES",
-      "weight": 0.209
+      "weight": 0.208
      },
      {
       "name": "HEALTHCARE",
-      "weight": 0.177
+      "weight": 0.181
      },
      {
       "name": "ENERGY",
-      "weight": 0.15
+      "weight": 0.147
      },
      {
       "name": "INDUSTRIALS",
@@ -8461,58 +8461,58 @@
      },
      {
       "name": "INFORMATION TECHNOLOGY",
-      "weight": 0.118
+      "weight": 0.116
      },
      {
       "name": "FINANCIALS",
-      "weight": 0.091
+      "weight": 0.09
      }
     ],
     "holdings": [
      {
-      "symbol": "PG",
-      "name": "PROCTER & GAMBLE CO",
+      "symbol": "TXN",
+      "name": "TEXAS INSTRUMENTS INC",
       "weight": 0.0458
      },
      {
-      "symbol": "TXN",
-      "name": "TEXAS INSTRUMENTS INC",
-      "weight": 0.0457
+      "symbol": "COP",
+      "name": "CONOCOPHILLIPS",
+      "weight": 0.0435
+     },
+     {
+      "symbol": "CVX",
+      "name": "CHEVRON CORP",
+      "weight": 0.0431
+     },
+     {
+      "symbol": "PG",
+      "name": "PROCTER & GAMBLE CO",
+      "weight": 0.0424
      },
      {
       "symbol": "KO",
       "name": "COCA-COLA CO",
-      "weight": 0.0441
-     },
-     {
-      "symbol": "HD",
-      "name": "THE HOME DEPOT INC",
-      "weight": 0.0419
-     },
-     {
-      "symbol": "AMGN",
-      "name": "AMGEN INC",
-      "weight": 0.0407
+      "weight": 0.0413
      }
     ],
     "holdingsCount": 102,
-    "asOf": "2026-11-20"
+    "asOf": "2026-11-27"
    }
   },
   "VIG": {
    "returns": {
-    "y1": 0.15999514951979776,
-    "y5": 0.10577988902148427,
-    "y10": 0.1376815990141822,
-    "y20": 0.10223024518365631,
-    "asOf": "2026-10-30"
+    "y1": 0.11908589121134194,
+    "y5": 0.10654726819147053,
+    "y10": 0.13317196714924995,
+    "y20": 0.10120052130032597,
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 242299642,
+    "avgDailyUsd": 269092079,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -9502,22 +9502,22 @@
     ],
     [
      "2026-11",
-     245.81
+     245.2
     ]
    ],
    "lastPrice": {
-    "close": 245.81,
-    "date": "2026-11-27"
+    "close": 245.2,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:56:37.034Z",
-    "profile": "2026-11-24T07:07:54.169Z"
+    "prices": "2026-12-01T12:07:39.082Z",
+    "profile": "2026-12-01T12:10:02.198Z"
    },
    "profile": {
     "ter": 0.0004,
     "netAssets": 135699999999,
-    "dividendYield": 0.0151,
+    "dividendYield": 0.0143,
     "inception": "2006-04-21",
     "sectors": [
      {
@@ -9573,23 +9573,23 @@
      }
     ],
     "holdingsCount": 303,
-    "asOf": "2026-11-20"
+    "asOf": "2026-11-27"
    }
   },
   "VNQ": {
    "returns": {
-    "y1": 0.09337573064361804,
-    "y5": 0.009096817556193848,
-    "y10": 0.05506572317172642,
-    "y20": 0.05357988266052982,
-    "asOf": "2026-10-30"
+    "y1": 0.08126965944835352,
+    "y5": 0.016005917733179498,
+    "y10": 0.05820367357855516,
+    "y20": 0.051795096866497525,
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 349297102,
+    "avgDailyUsd": 379887243,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -10643,17 +10643,17 @@
     ],
     [
      "2026-11",
-     96.24
+     95.15
     ]
    ],
    "lastPrice": {
-    "close": 96.24,
-    "date": "2026-11-27"
+    "close": 95.15,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:56:50.010Z",
-    "profile": "2026-11-24T07:08:07.160Z"
+    "prices": "2026-12-01T12:07:52.140Z",
+    "profile": "2026-12-01T12:10:15.072Z"
    },
    "profile": {
     "ter": 0.0013,
@@ -10694,23 +10694,23 @@
      }
     ],
     "holdingsCount": 155,
-    "asOf": "2026-11-20"
+    "asOf": "2026-11-27"
    }
   },
   "GLD": {
    "returns": {
-    "y1": -0.03352167771378911,
-    "y5": 0.1637916652064264,
-    "y10": 0.11302144981840834,
-    "y20": 0.0928607494634004,
-    "asOf": "2026-10-30"
+    "y1": -0.1436784572548211,
+    "y5": 0.14949543722712333,
+    "y10": 0.11508679402983057,
+    "y20": 0.0854899117266803,
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 3695040759,
+    "avgDailyUsd": 3265272013,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -11764,17 +11764,17 @@
     ],
     [
      "2026-11",
-     334.4
+     332.15
     ]
    ],
    "lastPrice": {
-    "close": 334.4,
-    "date": "2026-11-27"
+    "close": 332.15,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:57:02.983Z",
-    "profile": "2026-11-24T07:08:20.145Z"
+    "prices": "2026-12-01T12:08:05.020Z",
+    "profile": "2026-12-01T12:10:28.081Z"
    },
    "profile": {
     "ter": 0.004,
@@ -11784,23 +11784,23 @@
     "sectors": [],
     "holdings": [],
     "holdingsCount": 0,
-    "asOf": "2026-11-20"
+    "asOf": "2026-11-27"
    }
   },
   "AGG": {
    "returns": {
-    "y1": -0.0023150240698081026,
-    "y5": -0.0017184874051201504,
-    "y10": 0.01411464963793807,
-    "y20": 0.02927152917334852,
-    "asOf": "2026-10-30"
+    "y1": -0.006446735423582095,
+    "y5": -0.0018799946630577713,
+    "y10": 0.016946214031257734,
+    "y20": 0.028825872331210256,
+    "asOf": "2026-11-30"
    },
    "dollarVolume": {
-    "avgDailyUsd": 992955839,
+    "avgDailyUsd": 1070206935,
     "months": [
-     "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "monthly": [
@@ -12854,17 +12854,17 @@
     ],
     [
      "2026-11",
-     96.24
+     96.2
     ]
    ],
    "lastPrice": {
-    "close": 96.24,
-    "date": "2026-11-27"
+    "close": 96.2,
+    "date": "2026-11-30"
    },
-   "lastRefreshed": "2026-11-27",
+   "lastRefreshed": "2026-11-30",
    "fetched": {
-    "prices": "2026-11-28T04:54:39.975Z",
-    "profile": "2026-11-24T07:08:33.149Z"
+    "prices": "2026-12-01T12:05:42.047Z",
+    "profile": "2026-12-01T12:10:41.130Z"
    },
    "profile": {
     "ter": 0.0003,
@@ -12874,12 +12874,12 @@
     "sectors": [],
     "holdings": [],
     "holdingsCount": 0,
-    "asOf": "2026-11-20"
+    "asOf": "2026-11-27"
    }
   }
  },
  "ticker": {
-  "avgDailyUsd": 49468526642,
+  "avgDailyUsd": 55344130272,
   "etfCount": 12,
   "sessionSeconds": 23400,
   "method": "Součet průměrného denního objemu obchodů v USD (objem × závěrečná cena) sledovaných ETF za poslední 3 ukončené měsíce, vydělený počtem obchodních dní a délkou seance NYSE (6,5 h)."
