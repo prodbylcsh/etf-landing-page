@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T12:26:23.215Z",
+ "generatedAt": "2026-12-15T16:57:47.811Z",
  "sources": {
   "alphaVantage": {
    "name": "Alpha Vantage",
@@ -11,8 +11,8 @@
   }
  },
  "fx": {
-  "usdczk": 22.46,
-  "date": "2026-12-09",
+  "usdczk": 22.815,
+  "date": "2026-12-15",
   "monthly": {
    "2005-01": 23.118,
    "2005-02": 22.449,
@@ -277,22 +277,22 @@
    "2026-09": 21.522,
    "2026-10": 21.814,
    "2026-11": 22.404,
-   "2026-12": 22.46
+   "2026-12": 22.815
   },
   "source": "ČNB – kurzy devizového trhu",
   "sourceUrl": "https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt"
  },
  "listing": {
   "counts": {
-   "NYSE": 2748,
-   "BATS": 1581,
-   "NYSE ARCA": 345,
-   "NASDAQ": 1370,
+   "NYSE": 2746,
+   "BATS": 1596,
+   "NYSE ARCA": 358,
+   "NASDAQ": 1377,
    "AMEX": 34,
    "NYSE MKT": 7
   },
-  "nyseEtfCount": 3100,
-  "asOf": "2026-12-08",
+  "nyseEtfCount": 3111,
+  "asOf": "2026-12-15",
   "exchanges": {
    "VOO": "NYSE",
    "SPY": "NYSE",
@@ -1104,17 +1104,17 @@
     ],
     [
      "2026-12",
-     648.43
+     641.02
     ]
    ],
    "lastPrice": {
-    "close": 648.43,
-    "date": "2026-12-11"
+    "close": 641.02,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:27:32.545Z",
-    "profile": "2026-12-08T08:33:00.173Z"
+    "prices": "2026-12-15T16:58:15.939Z",
+    "profile": "2026-12-15T17:00:38.744Z"
    },
    "profile": {
     "ter": 0.0003,
@@ -1174,8 +1174,8 @@
       "weight": 0.0252
      }
     ],
-    "holdingsCount": 514,
-    "asOf": "2026-12-04"
+    "holdingsCount": 515,
+    "asOf": "2026-12-11"
    }
   },
   "SPY": {
@@ -2249,17 +2249,17 @@
     ],
     [
      "2026-12",
-     705.29
+     697.43
     ]
    ],
    "lastPrice": {
-    "close": 705.29,
-    "date": "2026-12-11"
+    "close": 697.43,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:27:45.637Z",
-    "profile": "2026-12-08T08:33:13.179Z"
+    "prices": "2026-12-15T16:58:29.034Z",
+    "profile": "2026-12-15T17:00:52.239Z"
    },
    "profile": {
     "ter": 0.000945,
@@ -2269,19 +2269,19 @@
     "sectors": [
      {
       "name": "INFORMATION TECHNOLOGY",
-      "weight": 0.35
+      "weight": 0.343
      },
      {
       "name": "FINANCIALS",
-      "weight": 0.107
+      "weight": 0.108
      },
      {
       "name": "HEALTHCARE",
-      "weight": 0.102
+      "weight": 0.107
      },
      {
       "name": "CONSUMER DISCRETIONARY",
-      "weight": 0.099
+      "weight": 0.098
      },
      {
       "name": "COMMUNICATION SERVICES",
@@ -2289,38 +2289,38 @@
      },
      {
       "name": "INDUSTRIALS",
-      "weight": 0.085
+      "weight": 0.084
      }
     ],
     "holdings": [
      {
       "symbol": "AAPL",
       "name": "APPLE INC",
-      "weight": 0.0802
-     },
-     {
-      "symbol": "NVDA",
-      "name": "NVIDIA CORP",
-      "weight": 0.0593
+      "weight": 0.0825
      },
      {
       "symbol": "MSFT",
       "name": "MICROSOFT CORP",
-      "weight": 0.0552
+      "weight": 0.0565
+     },
+     {
+      "symbol": "NVDA",
+      "name": "NVIDIA CORP",
+      "weight": 0.0502
      },
      {
       "symbol": "AMZN",
       "name": "AMAZON.COM INC",
-      "weight": 0.0403
+      "weight": 0.0406
      },
      {
       "symbol": "GOOGL",
       "name": "ALPHABET INC CLASS A",
-      "weight": 0.0275
+      "weight": 0.0267
      }
     ],
-    "holdingsCount": 501,
-    "asOf": "2026-12-04"
+    "holdingsCount": 506,
+    "asOf": "2026-12-11"
    }
   },
   "IVV": {
@@ -3394,39 +3394,39 @@
     ],
     [
      "2026-12",
-     708.49
+     700.52
     ]
    ],
    "lastPrice": {
-    "close": 708.49,
-    "date": "2026-12-11"
+    "close": 700.52,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:27:58.576Z",
-    "profile": "2026-12-08T08:33:26.041Z"
+    "prices": "2026-12-15T16:58:42.057Z",
+    "profile": "2026-12-15T17:01:04.757Z"
    },
    "profile": {
     "ter": 0.0003,
     "netAssets": 853400000000,
-    "dividendYield": 0.0096,
+    "dividendYield": 0.0099,
     "inception": "2000-05-15",
     "sectors": [
      {
       "name": "INFORMATION TECHNOLOGY",
-      "weight": 0.35
+      "weight": 0.343
      },
      {
       "name": "FINANCIALS",
-      "weight": 0.107
+      "weight": 0.108
      },
      {
       "name": "HEALTHCARE",
-      "weight": 0.102
+      "weight": 0.107
      },
      {
       "name": "CONSUMER DISCRETIONARY",
-      "weight": 0.1
+      "weight": 0.098
      },
      {
       "name": "COMMUNICATION SERVICES",
@@ -3434,38 +3434,38 @@
      },
      {
       "name": "INDUSTRIALS",
-      "weight": 0.085
+      "weight": 0.084
      }
     ],
     "holdings": [
      {
       "symbol": "AAPL",
       "name": "APPLE INC",
-      "weight": 0.0802
-     },
-     {
-      "symbol": "NVDA",
-      "name": "NVIDIA CORP",
-      "weight": 0.0592
+      "weight": 0.0824
      },
      {
       "symbol": "MSFT",
       "name": "MICROSOFT CORP",
-      "weight": 0.0552
+      "weight": 0.0565
+     },
+     {
+      "symbol": "NVDA",
+      "name": "NVIDIA CORP",
+      "weight": 0.0501
      },
      {
       "symbol": "AMZN",
       "name": "AMAZON.COM INC",
-      "weight": 0.0403
+      "weight": 0.0406
      },
      {
       "symbol": "GOOGL",
       "name": "ALPHABET INC CLASS A",
-      "weight": 0.0275
+      "weight": 0.0266
      }
     ],
-    "holdingsCount": 466,
-    "asOf": "2026-12-04"
+    "holdingsCount": 508,
+    "asOf": "2026-12-11"
    }
   },
   "VTI": {
@@ -4539,17 +4539,17 @@
     ],
     [
      "2026-12",
-     348.38
+     344.55
     ]
    ],
    "lastPrice": {
-    "close": 348.38,
-    "date": "2026-12-11"
+    "close": 344.55,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:28:11.649Z",
-    "profile": "2026-12-08T08:33:39.150Z"
+    "prices": "2026-12-15T16:58:55.312Z",
+    "profile": "2026-12-15T17:01:18.582Z"
    },
    "profile": {
     "ter": 0.0003,
@@ -4610,7 +4610,7 @@
      }
     ],
     "holdingsCount": 2531,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-11"
    }
   },
   "VT": {
@@ -5516,21 +5516,21 @@
     ],
     [
      "2026-12",
-     146.11
+     144.65
     ]
    ],
    "lastPrice": {
-    "close": 146.11,
-    "date": "2026-12-11"
+    "close": 144.65,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:28:24.571Z",
-    "profile": "2026-12-08T08:33:52.071Z"
+    "prices": "2026-12-15T16:59:08.052Z",
+    "profile": "2026-12-15T17:01:30.776Z"
    },
    "profile": {
     "ter": 0.0006,
-    "netAssets": 101500000000,
+    "netAssets": 100800000000,
     "dividendYield": 0.016,
     "inception": "2008-06-24",
     "sectors": [
@@ -5587,7 +5587,7 @@
      }
     ],
     "holdingsCount": 314,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-11"
    }
   },
   "VEA": {
@@ -6537,21 +6537,21 @@
     ],
     [
      "2026-12",
-     65.89
+     65.19
     ]
    ],
    "lastPrice": {
-    "close": 65.89,
-    "date": "2026-12-11"
+    "close": 65.19,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:28:37.584Z",
-    "profile": "2026-12-08T08:34:05.450Z"
+    "prices": "2026-12-15T16:59:20.913Z",
+    "profile": "2026-12-15T17:01:43.819Z"
    },
    "profile": {
     "ter": 0.0003,
-    "netAssets": 303800000000,
+    "netAssets": 301800000000,
     "dividendYield": 0.0254,
     "inception": "2007-07-20",
     "sectors": [
@@ -6604,7 +6604,7 @@
      }
     ],
     "holdingsCount": 2839,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-11"
    }
   },
   "VWO": {
@@ -7666,21 +7666,21 @@
     ],
     [
      "2026-12",
-     53.07
+     52.43
     ]
    ],
    "lastPrice": {
-    "close": 53.07,
-    "date": "2026-12-11"
+    "close": 52.43,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:28:50.597Z",
-    "profile": "2026-12-08T08:34:18.067Z"
+    "prices": "2026-12-15T16:59:33.808Z",
+    "profile": "2026-12-15T17:01:57.190Z"
    },
    "profile": {
     "ter": 0.0006,
-    "netAssets": 153600000000,
+    "netAssets": 153400000000,
     "dividendYield": 0.0221,
     "inception": "2005-03-04",
     "sectors": [],
@@ -7712,7 +7712,7 @@
      }
     ],
     "holdingsCount": 12,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-11"
    }
   },
   "SCHD": {
@@ -8458,78 +8458,78 @@
     ],
     [
      "2026-12",
-     34.02
+     33.63
     ]
    ],
    "lastPrice": {
-    "close": 34.02,
-    "date": "2026-12-11"
+    "close": 33.63,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:29:03.474Z",
-    "profile": "2026-12-08T08:34:31.152Z"
+    "prices": "2026-12-15T16:59:46.811Z",
+    "profile": "2026-12-15T17:02:09.789Z"
    },
    "profile": {
     "ter": 0.0006,
     "netAssets": 123400000000,
-    "dividendYield": 0.0306,
+    "dividendYield": 0.031,
     "inception": "2011-10-20",
     "sectors": [
      {
       "name": "CONSUMER STAPLES",
-      "weight": 0.205
+      "weight": 0.206
      },
      {
       "name": "HEALTHCARE",
-      "weight": 0.183
+      "weight": 0.182
      },
      {
       "name": "ENERGY",
-      "weight": 0.151
+      "weight": 0.148
      },
      {
       "name": "INDUSTRIALS",
-      "weight": 0.122
+      "weight": 0.123
      },
      {
       "name": "INFORMATION TECHNOLOGY",
-      "weight": 0.116
+      "weight": 0.114
      },
      {
       "name": "FINANCIALS",
-      "weight": 0.089
+      "weight": 0.085
      }
     ],
     "holdings": [
      {
       "symbol": "PG",
       "name": "PROCTER & GAMBLE CO",
-      "weight": 0.046
-     },
-     {
-      "symbol": "TXN",
-      "name": "TEXAS INSTRUMENTS INC",
-      "weight": 0.0457
-     },
-     {
-      "symbol": "HD",
-      "name": "THE HOME DEPOT INC",
-      "weight": 0.044
+      "weight": 0.047
      },
      {
       "symbol": "KO",
       "name": "COCA-COLA CO",
-      "weight": 0.042
+      "weight": 0.0431
+     },
+     {
+      "symbol": "HD",
+      "name": "THE HOME DEPOT INC",
+      "weight": 0.0428
      },
      {
       "symbol": "AMGN",
       "name": "AMGEN INC",
-      "weight": 0.0416
+      "weight": 0.0426
+     },
+     {
+      "symbol": "TXN",
+      "name": "TEXAS INSTRUMENTS INC",
+      "weight": 0.0425
      }
     ],
     "holdingsCount": 102,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-11"
    }
   },
   "VIG": {
@@ -9539,21 +9539,21 @@
     ],
     [
      "2026-12",
-     238.88
+     236.32
     ]
    ],
    "lastPrice": {
-    "close": 238.88,
-    "date": "2026-12-11"
+    "close": 236.32,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:29:16.615Z",
-    "profile": "2026-12-08T08:34:44.088Z"
+    "prices": "2026-12-15T16:59:59.942Z",
+    "profile": "2026-12-15T17:02:23.222Z"
    },
    "profile": {
     "ter": 0.0004,
-    "netAssets": 135199999999,
+    "netAssets": 135000000000,
     "dividendYield": 0.0143,
     "inception": "2006-04-21",
     "sectors": [
@@ -9609,8 +9609,8 @@
       "weight": 0.0373
      }
     ],
-    "holdingsCount": 303,
-    "asOf": "2026-12-04"
+    "holdingsCount": 343,
+    "asOf": "2026-12-11"
    }
   },
   "VNQ": {
@@ -10684,21 +10684,21 @@
     ],
     [
      "2026-12",
-     94.86
+     94.82
     ]
    ],
    "lastPrice": {
-    "close": 94.86,
-    "date": "2026-12-11"
+    "close": 94.82,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:29:29.676Z",
-    "profile": "2026-12-08T08:34:57.095Z"
+    "prices": "2026-12-15T17:00:13.292Z",
+    "profile": "2026-12-15T17:02:36.206Z"
    },
    "profile": {
     "ter": 0.0013,
-    "netAssets": 70200000000,
+    "netAssets": 70400000000,
     "dividendYield": 0.0358,
     "inception": "2004-09-23",
     "sectors": [
@@ -10735,7 +10735,7 @@
      }
     ],
     "holdingsCount": 155,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-11"
    }
   },
   "GLD": {
@@ -11809,17 +11809,17 @@
     ],
     [
      "2026-12",
-     340.79
+     335.36
     ]
    ],
    "lastPrice": {
-    "close": 340.79,
-    "date": "2026-12-11"
+    "close": 335.36,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:29:42.567Z",
-    "profile": "2026-12-08T08:35:10.121Z"
+    "prices": "2026-12-15T17:00:25.951Z",
+    "profile": "2026-12-15T17:02:49.358Z"
    },
    "profile": {
     "ter": 0.004,
@@ -11829,7 +11829,7 @@
     "sectors": [],
     "holdings": [],
     "holdingsCount": 0,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-11"
    }
   },
   "AGG": {
@@ -12903,17 +12903,17 @@
     ],
     [
      "2026-12",
-     96.19
+     96.42
     ]
    ],
    "lastPrice": {
-    "close": 96.19,
-    "date": "2026-12-11"
+    "close": 96.42,
+    "date": "2026-12-14"
    },
-   "lastRefreshed": "2026-12-11",
+   "lastRefreshed": "2026-12-14",
    "fetched": {
-    "prices": "2026-12-12T12:27:19.604Z",
-    "profile": "2026-12-08T08:35:23.135Z"
+    "prices": "2026-12-15T16:58:02.959Z",
+    "profile": "2026-12-15T17:03:02.373Z"
    },
    "profile": {
     "ter": 0.0003,
@@ -12923,7 +12923,7 @@
     "sectors": [],
     "holdings": [],
     "holdingsCount": 0,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-11"
    }
   }
  },
