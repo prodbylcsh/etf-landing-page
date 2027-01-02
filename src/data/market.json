@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T03:57:04.096Z",
+ "generatedAt": "2027-01-02T03:38:29.979Z",
  "sources": {
   "alphaVantage": {
    "name": "Alpha Vantage",
@@ -318,7 +318,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 6032679498,
+    "avgDailyUsd": 6033828091,
     "months": [
      "2026-10",
      "2026-11",
@@ -1113,7 +1113,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:57:19.082Z",
+    "prices": "2027-01-02T03:38:44.749Z",
     "profile": "2026-12-29T04:52:41.241Z"
    },
    "profile": {
@@ -1187,7 +1187,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 36642442764,
+    "avgDailyUsd": 36715959184,
     "months": [
      "2026-10",
      "2026-11",
@@ -2258,7 +2258,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:57:32.172Z",
+    "prices": "2027-01-02T03:38:57.767Z",
     "profile": "2026-12-29T04:52:54.183Z"
    },
    "profile": {
@@ -2332,7 +2332,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 4923335308,
+    "avgDailyUsd": 4923595437,
     "months": [
      "2026-10",
      "2026-11",
@@ -3403,7 +3403,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:57:45.083Z",
+    "prices": "2027-01-02T03:39:10.787Z",
     "profile": "2026-12-29T04:53:09.819Z"
    },
    "profile": {
@@ -3477,7 +3477,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 1393369319,
+    "avgDailyUsd": 1393569422,
     "months": [
      "2026-10",
      "2026-11",
@@ -4548,7 +4548,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:57:58.189Z",
+    "prices": "2027-01-02T03:39:24.130Z",
     "profile": "2026-12-29T04:53:20.265Z"
    },
    "profile": {
@@ -4622,7 +4622,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 500644312,
+    "avgDailyUsd": 500659588,
     "months": [
      "2026-10",
      "2026-11",
@@ -5525,7 +5525,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:58:11.148Z",
+    "prices": "2027-01-02T03:39:36.781Z",
     "profile": "2026-12-29T04:53:33.519Z"
    },
    "profile": {
@@ -5599,7 +5599,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 890341258,
+    "avgDailyUsd": 890513084,
     "months": [
      "2026-10",
      "2026-11",
@@ -6546,7 +6546,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:58:24.178Z",
+    "prices": "2027-01-02T03:39:49.809Z",
     "profile": "2026-12-29T04:53:46.401Z"
    },
    "profile": {
@@ -6616,7 +6616,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 629798577,
+    "avgDailyUsd": 629951976,
     "months": [
      "2026-10",
      "2026-11",
@@ -7675,7 +7675,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:58:37.167Z",
+    "prices": "2027-01-02T03:40:02.812Z",
     "profile": "2026-12-29T04:53:59.159Z"
    },
    "profile": {
@@ -7724,7 +7724,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 887509518,
+    "avgDailyUsd": 887563498,
     "months": [
      "2026-10",
      "2026-11",
@@ -8467,7 +8467,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:58:50.175Z",
+    "prices": "2027-01-02T03:40:15.807Z",
     "profile": "2026-12-29T04:54:12.214Z"
    },
    "profile": {
@@ -8541,7 +8541,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 340646943,
+    "avgDailyUsd": 340647834,
     "months": [
      "2026-10",
      "2026-11",
@@ -9548,7 +9548,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:59:03.180Z",
+    "prices": "2027-01-02T03:40:28.813Z",
     "profile": "2026-12-29T04:54:34.245Z"
    },
    "profile": {
@@ -9622,7 +9622,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 360270453,
+    "avgDailyUsd": 360301376,
     "months": [
      "2026-10",
      "2026-11",
@@ -10693,7 +10693,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:59:16.190Z",
+    "prices": "2027-01-02T03:40:41.830Z",
     "profile": "2026-12-29T04:54:38.209Z"
    },
    "profile": {
@@ -10747,7 +10747,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 2946742763,
+    "avgDailyUsd": 2948588561,
     "months": [
      "2026-10",
      "2026-11",
@@ -11818,7 +11818,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:59:29.210Z",
+    "prices": "2027-01-02T03:40:54.835Z",
     "profile": "2026-12-29T04:54:51.176Z"
    },
    "profile": {
@@ -11841,7 +11841,7 @@
     "asOf": "2026-12-31"
    },
    "dollarVolume": {
-    "avgDailyUsd": 1145160218,
+    "avgDailyUsd": 1145162589,
     "months": [
      "2026-10",
      "2026-11",
@@ -12912,7 +12912,7 @@
    },
    "lastRefreshed": "2026-12-31",
    "fetched": {
-    "prices": "2027-01-01T03:57:06.166Z",
+    "prices": "2027-01-02T03:38:31.772Z",
     "profile": "2026-12-29T04:55:04.216Z"
    },
    "profile": {
@@ -12928,7 +12928,7 @@
   }
  },
  "ticker": {
-  "avgDailyUsd": 56692940931,
+  "avgDailyUsd": 56770340640,
   "etfCount": 12,
   "sessionSeconds": 23400,
   "method": "Součet průměrného denního objemu obchodů v USD (objem × závěrečná cena) sledovaných ETF za poslední 3 ukončené měsíce, vydělený počtem obchodních dní a délkou seance NYSE (6,5 h)."
